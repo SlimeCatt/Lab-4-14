@@ -1,3 +1,10 @@
+.vs*
+*.vcx*
+*.sln
+*.cpp
+x64
+x86
+
 # Prerequisites
 *.d
 
